@@ -1,0 +1,11 @@
+channels:
+    - conda-forge
+dependencies:
+    - python=3.10
+    - pyflakes
+    - numpy=2.0.0
+    - cython=0.29.36
+    - setuptools
+    - pytest
+    - mock
+    - curl
