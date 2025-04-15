@@ -2486,6 +2486,7 @@ int Action_GIST::SyncAction() {
 
 /** Do the translational entropy calc in parallel */
 int Action_GIST::ParallelPostCalc() {
+  if (!this -> skipS_) {
   gist_print_TE_.Start();
   mprintf("    GIST: Performing translational entropy calc in parallel.\n");
   gist_entropy_comm_.Start();
@@ -2565,6 +2566,7 @@ int Action_GIST::ParallelPostCalc() {
 //  }
 //  trajComm_.MasterBcast( &watCountSubvol_, 1, MPI_INT );
   gist_print_TE_.Stop();
+  }
   return 0;
 }
 #endif
